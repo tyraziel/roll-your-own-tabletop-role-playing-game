@@ -1,0 +1,118 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KidzMash — Design Your Character Creation Rules</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f5;color:#17243a;font-family:Arial,Helvetica,sans-serif}
+.sheet{width:8.5in;min-height:11in;margin:20px auto;padding:.52in .58in;background:white;box-shadow:0 3px 18px #0002}
+h1{font-size:22px;line-height:1.16;margin:0 0 5px}
+.sub{font-size:12px;color:#526073;margin:0 0 15px}
+h2{font-size:15px;margin:0 0 7px}
+p{font-size:12px;line-height:1.45;margin:6px 0}
+.lead{background:#e8eef7;border:2px solid #344b6a;border-left:6px solid #344b6a;border-radius:9px;padding:10px 13px;margin-bottom:12px}
+.section{border:1px solid #aab6c4;border-radius:8px;background:#f1f3f6;padding:10px 13px;margin-bottom:11px;break-inside:avoid}
+.answer{display:inline-block;min-width:65px;height:19px;border-bottom:1px solid #65758a;vertical-align:baseline}
+.line{height:23px;border-bottom:1px solid #aab6c4}
+.optional{font-size:11px;font-weight:normal;color:#526073}
+.example{background:white;border:1px solid #b9c5d3;border-radius:7px;padding:8px 10px;margin-top:8px}
+.example-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
+.stat{display:flex;align-items:center;justify-content:space-between;font-size:12px;gap:8px}
+.dots{font-size:18px;letter-spacing:2px;white-space:nowrap;line-height:1.2}
+.choice{display:inline-block;margin-right:14px;font-size:12px}
+.square{display:inline-block;width:12px;height:12px;border:1px solid #65758a;background:white;vertical-align:-1px;margin-right:5px}
+.fine{font-size:11px;color:#526073}
+@page{size:letter portrait;margin:0}
+@media print{
+  body{background:white}
+  .sheet{margin:0;box-shadow:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media screen and (max-width:850px){
+  .sheet{width:100%;min-height:auto;margin:0;padding:22px}
+}
+@media screen and (max-width:480px){
+  .example-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <h1>Design Your Character Creation Rules</h1>
+  <p class="sub">KidzMash: Roll your own tabletop role playing game!</p>
+
+  <section class="lead">
+    <h2>What Is a Character?</h2>
+    <p>Characters are <strong>sentient beings</strong>. That means a character can be any being in your game that can think, perceive, and experience the world around them.</p>
+    <p>The other people in your game play <strong>player characters</strong>. Sometimes their characters meet <strong>non-player characters (NPCs)</strong>, who are usually played by the <strong>Game Master</strong>.</p>
+    <p><strong>Refer back to your Challenge &amp; Conflict Resolution worksheet</strong> to decide how characters are created in your game.</p>
+  </section>
+
+  <section class="section">
+    <h2>1. General Pool</h2>
+    <p>Every character has a General Pool to use when attempting challenges.</p>
+    <p>How many General Pool points does a character start with? <span class="answer"></span></p>
+    <p>Does every character start with the same General Pool?</p>
+    <p>
+      <span class="choice"><span class="square"></span>Yes</span>
+      <span class="choice"><span class="square"></span>No</span>
+    </p>
+    <p>If not, how do players determine their starting General Pool?</p>
+    <div class="line"></div>
+  </section>
+
+  <section class="section">
+    <h2>2. Attributes <span class="optional">(Optional)</span></h2>
+    <p>If your game uses attributes, refer back to the attributes you selected or created. Players assign points to show what their characters are good at.</p>
+    <p>How many attribute points can a player assign? <span class="answer"></span></p>
+    <p>Minimum starting points in one attribute: <span class="answer"></span> Maximum: <span class="answer"></span></p>
+
+    <div class="example">
+      <p><strong>Example:</strong> Two characters each have six attribute points to assign.</p>
+      <div class="example-grid">
+        <div>
+          <p><strong>The Builder</strong></p>
+          <div class="stat">Strength <span class="dots">●●●●○</span></div>
+          <div class="stat">Agility <span class="dots">●○○○○</span></div>
+          <div class="stat">Intelligence <span class="dots">●○○○○</span></div>
+          <div class="stat">Charisma <span class="dots">○○○○○</span></div>
+        </div>
+        <div>
+          <p><strong>The Inventor</strong></p>
+          <div class="stat">Strength <span class="dots">○○○○○</span></div>
+          <div class="stat">Agility <span class="dots">●○○○○</span></div>
+          <div class="stat">Intelligence <span class="dots">●●●●○</span></div>
+          <div class="stat">Charisma <span class="dots">●○○○○</span></div>
+        </div>
+      </div>
+      <p class="fine">Each filled circle represents one point. Both characters have six points, but they are good at different things.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>3. Skills &amp; Traits <span class="optional">(Optional)</span></h2>
+    <p>If your game uses skills or traits, players can assign points to represent special abilities, knowledge, or other things that make their characters unique.</p>
+    <p>How many skill and trait points can a player assign? <span class="answer"></span></p>
+    <p>Maximum starting points in one skill or trait: <span class="answer"></span></p>
+    <p>Where do players get their skills and traits?</p>
+    <p>
+      <span class="choice"><span class="square"></span>A list you create</span>
+      <span class="choice"><span class="square"></span>Invent their own</span>
+      <span class="choice"><span class="square"></span>Both</span>
+    </p>
+
+    <div class="example">
+      <p><strong>Example:</strong> A character with four skill and trait points might assign them like this:</p>
+      <div class="stat">Climbing <span class="dots">●●○○○</span></div>
+      <div class="stat">Cooking <span class="dots">●○○○○</span></div>
+      <div class="stat">Animal Friend <span class="dots">●○○○○</span></div>
+    </div>
+  </section>
+
+  <p class="fine"><strong>Game designer tip:</strong> The point values and circles in the examples are just examples. You decide the rules for your game! If you do not use attributes or skills and traits, skip those sections.</p>
+</main>
+</body>
+</html>
